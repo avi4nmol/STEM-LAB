@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b0b0d" />
+  <meta name="description" content="STEM LAB — Build. Experiment. Learn. A student-focused interactive electronics and robotics component explorer created by Avi Anmol." />
+  <title>STEM LAB — Build. Experiment. Learn.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+
+  <div class="scroll-progress"><span></span></div>
+
+  <div class="loader">
+    <div class="loader-inner">
+      <div class="loader-mark">SL</div>
+      <div class="loader-line"><span></span></div>
+      <p>INITIALIZING STEM LAB <strong>•</strong> 2026</p>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <a class="brand magnetic" href="#home" aria-label="STEM LAB home">
+      <span class="brand-square">SL</span>
+      <span>STEM<br><b>LAB</b></span>
+    </a>
+
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#components">Components</a>
+      <a href="#projects">Projects</a>
+      <a href="#paths">Learning</a>
+      <a href="#safety">Safety</a>
+    </nav>
+
+    <a class="header-cta magnetic" href="#explorer">
+      <span>Explore</span><span class="arrow">↗</span>
+    </a>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-grid"></div>
+      <div class="hero-noise"></div>
+
+      <div class="hero-copy">
+        <p class="eyebrow reveal">HANDS-ON STEM LEARNING HUB</p>
+        <h1 class="hero-title">
+          <span class="line reveal">TURN IDEAS</span>
+          <span class="line reveal"><em>INTO</em> REAL</span>
+          <span class="line reveal">THINGS<span class="accent-dot">.</span></span>
+        </h1>
+        <p class="hero-description reveal">
+          Explore electronics, robotics, coding and embedded systems through hands-on projects.
+          Learn by building. Build by experimenting. Share by participating.
+        </p>
+
+        <div class="hero-actions reveal">
+          <a href="#explorer" class="btn btn-primary magnetic">Explore Components <span>↗</span></a>
+          <a href="#projects" class="btn btn-ghost magnetic">Start Building <span>→</span></a>
+        </div>
+      </div>
+
+      <div class="hero-orbit" aria-hidden="true">
+        <div class="orbit orbit-1"></div>
+        <div class="orbit orbit-2"></div>
+        <div class="orbit-core">
+          <span>BUILD</span>
+          <span>TEST</span>
+          <span>IMPROVE</span>
+        </div>
+      </div>
+
+      <div class="hero-side-note">
+        <span>01</span>
+        <span>SCROLL TO EXPLORE</span>
+      </div>
+    </section>
+
+    <section class="statement section-dark">
+      <div class="section-label">/ 01 — THE PLATFORM</div>
+      <div class="statement-grid">
+        <h2 class="display reveal">SEE IT.<br><span>CONNECT IT.</span><br>MAKE IT.</h2>
+        <div class="statement-text">
+          <p class="lead reveal">STEM becomes easier when you can see, connect, test, break, rebuild, and improve things yourself.</p>
+          <p class="reveal">This platform is designed to help students explore electronics and programming using affordable, beginner-friendly hardware.</p>
+          <div class="mini-tags reveal">
+            <span>Electronics</span><span>Arduino</span><span>Robotics</span><span>IoT</span><span>Automation</span><span>Prototyping</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="components" class="components section-light">
+      <div class="section-label">/ 02 — COMPONENTS</div>
+      <div class="section-heading">
+        <h2 class="display reveal">EXPLORE<br><span>THE HARDWARE.</span></h2>
+        <p class="section-intro reveal">Every board, sensor and module is another tool for turning an idea into a working prototype.</p>
+      </div>
+
+      <div id="explorer" class="explorer-wrap">
+        <div class="explorer-toolbar">
+          <div class="search-box">
+            <span>⌕</span>
+            <input id="componentSearch" type="search" placeholder="Search Arduino, sensor, motor..." aria-label="Search components">
+          </div>
+          <div class="filter-row" id="filterRow">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="board">Boards</button>
+            <button class="filter-btn" data-filter="sensor">Sensors</button>
+            <button class="filter-btn" data-filter="module">Modules</button>
+            <button class="filter-btn" data-filter="electronic">Electronics</button>
+            <button class="filter-btn" data-filter="tool">Tools</button>
+          </div>
+        </div>
+
+        <div id="componentGrid" class="component-grid"></div>
+      </div>
+    </section>
+
+    <section class="marquee-section" aria-label="STEM values">
+      <div class="marquee-track">
+        <span>LEARN</span><b>✦</b><span>BUILD</span><b>✦</b><span>FAIL</span><b>✦</b><span>DEBUG</span><b>✦</b><span>IMPROVE</span><b>✦</b><span>SHARE</span><b>✦</b>
+        <span>LEARN</span><b>✦</b><span>BUILD</span><b>✦</b><span>FAIL</span><b>✦</b><span>DEBUG</span><b>✦</b><span>IMPROVE</span><b>✦</b><span>SHARE</span><b>✦</b>
+      </div>
+    </section>
+
+    <section id="projects" class="projects section-dark">
+      <div class="section-label">/ 03 — PROJECTS</div>
+      <div class="section-heading">
+        <h2 class="display reveal">START SMALL.<br><span>BUILD SOMETHING REAL.</span></h2>
+        <p class="section-intro reveal">Six beginner-friendly ideas that can become the first step toward much bigger systems.</p>
+      </div>
+
+      <div id="projectGrid" class="project-grid"></div>
+    </section>
+
+    <section id="paths" class="paths section-light">
+      <div class="section-label">/ 04 — LEARNING PATHS</div>
+      <div class="paths-heading">
+        <h2 class="display reveal">CHOOSE<br><span>YOUR LEVEL.</span></h2>
+        <p class="section-intro reveal">Start where you are. Keep moving. Your confidence grows one build at a time.</p>
+      </div>
+
+      <div class="path-grid">
+        <article class="path-card">
+          <div class="path-number">01</div>
+          <div class="path-icon">🌱</div>
+          <h3>BEGINNER</h3>
+          <p>Basic electronics, breadboards, LEDs, resistors, buttons, Arduino basics and simple sensors.</p>
+          <strong>Goal — first working circuit.</strong>
+          <div class="path-progress"><span style="width:34%"></span></div>
+        </article>
+        <article class="path-card featured">
+          <div class="path-number">02</div>
+          <div class="path-icon">⚡</div>
+          <h3>INTERMEDIATE</h3>
+          <p>Multiple sensors, motors, displays, communication, data collection and more advanced Arduino programming.</p>
+          <strong>Goal — complete interactive projects.</strong>
+          <div class="path-progress"><span style="width:66%"></span></div>
+        </article>
+        <article class="path-card">
+          <div class="path-number">03</div>
+          <div class="path-icon">🚀</div>
+          <h3>ADVANCED</h3>
+          <p>ESP32, IoT, wireless communication, robotics, automation, embedded systems and advanced programming.</p>
+          <strong>Goal — intelligent systems.</strong>
+          <div class="path-progress"><span style="width:100%"></span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="workflow section-dark">
+      <div class="section-label">/ 05 — HOW IT WORKS</div>
+      <h2 class="display reveal">IDEA → PROTOTYPE → <span>REAL THING.</span></h2>
+      <div class="workflow-track">
+        <div class="workflow-line"></div>
+        <div class="workflow-step"><div>01</div><h3>IMAGINE</h3><p>Start with a problem you want to solve.</p></div>
+        <div class="workflow-step"><div>02</div><h3>CHOOSE</h3><p>Select boards, sensors and modules.</p></div>
+        <div class="workflow-step"><div>03</div><h3>CONNECT</h3><p>Build your circuit with a breadboard and wires.</p></div>
+        <div class="workflow-step"><div>04</div><h3>CODE</h3><p>Process inputs and control outputs.</p></div>
+        <div class="workflow-step"><div>05</div><h3>TEST</h3><p>Check what works and debug what does not.</p></div>
+        <div class="workflow-step"><div>06</div><h3>IMPROVE</h3><p>Optimize, rebuild, test again.</p></div>
+        <div class="workflow-step"><div>07</div><h3>SHARE</h3><p>Document your project and inspire someone else.</p></div>
+      </div>
+    </section>
+
+    <section id="safety" class="safety section-light">
+      <div class="section-label">/ 06 — SAFETY FIRST</div>
+      <div class="safety-box">
+        <div class="safety-symbol">!</div>
+        <div>
+          <h2>BUILD SMART.<br><span>BUILD SAFELY.</span></h2>
+          <p>Use appropriate low-voltage educational circuits, check component voltage and polarity, never short-circuit a power source, and disconnect power before changing a circuit.</p>
+          <p>Handle soldering equipment carefully and get help from a teacher or responsible adult when using unfamiliar equipment. Do not experiment with mains electricity as a beginner.</p>
+          <strong>Good engineers don't just make things work. They make them work safely.</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="participate section-dark">
+      <div class="section-label">/ 07 — PARTICIPATE</div>
+      <div class="participate-layout">
+        <div>
+          <h2 class="display reveal">DON'T JUST LEARN STEM.<br><span>PARTICIPATE IN IT.</span></h2>
+          <p class="lead reveal">STEM grows when students share ideas, experiments and projects.</p>
+        </div>
+        <div class="participate-list">
+          <div><span>01</span><b>Project Challenges</b><small>Solve real-world problems.</small></div>
+          <div><span>02</span><b>Build Competitions</b><small>Create prototypes and demonstrate them.</small></div>
+          <div><span>03</span><b>School STEM Clubs</b><small>Work together and teach each other.</small></div>
+          <div><span>04</span><b>Project Showcases</b><small>Share your creations and explain them.</small></div>
+          <div><span>05</span><b>Open Projects</b><small>Build your own version of great ideas.</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="journey">
+      <div class="journey-bg"></div>
+      <div class="journey-content">
+        <p class="eyebrow reveal">YOUR STEM JOURNEY</p>
+        <h2 class="display display-xl reveal">ONE COMPONENT<br><span>CAN START</span><br>A WHOLE JOURNEY.</h2>
+        <p class="journey-text reveal">You might start with an LED. Then a sensor. Then a robot. Then an IoT device. Then your own invention.</p>
+        <div class="journey-sequence reveal">
+          <span>LED</span><i>→</i><span>SENSOR</span><i>→</i><span>ROBOT</span><i>→</i><span>IoT</span><i>→</i><span>YOU</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section section-light">
+      <div class="cta-shape"></div>
+      <div class="cta-inner">
+        <p class="eyebrow reveal">READY TO BUILD?</p>
+        <h2 class="display display-xl reveal">MAKE SOMETHING.<br><span>SHARE SOMETHING.</span><br>INSPIRE SOMEONE.</h2>
+        <div class="cta-actions reveal">
+          <a href="#explorer" class="btn btn-primary magnetic">Build Your First Project <span>↗</span></a>
+          <a href="#components" class="btn btn-dark magnetic">Explore Components <span>→</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-dark">
+    <div class="footer-top">
+      <a class="brand brand-footer" href="#home">
+        <span class="brand-square">SL</span>
+        <span>STEM<br><b>LAB</b></span>
+      </a>
+      <div class="footer-claim">LEARN. BUILD.<br>EXPERIMENT.<br>PARTICIPATE.</div>
+      <div class="footer-credit">CREATED BY<br><strong>AVI ANMOL</strong></div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 STEM LAB</span>
+      <span>STUDENT-FOCUSED ELECTRONICS • ROBOTICS • PROGRAMMING</span>
+      <a href="#home">BACK TO TOP ↑</a>
+    </div>
+  </footer>
+
+  <div class="modal" id="componentModal" aria-hidden="true">
+    <div class="modal-backdrop"></div>
+    <div class="modal-card">
+      <button class="modal-close" aria-label="Close component details">×</button>
+      <div class="modal-kicker" id="modalCategory"></div>
+      <div class="modal-icon" id="modalIcon"></div>
+      <h3 id="modalTitle"></h3>
+      <p class="modal-copy" id="modalDescription"></p>
+      <div class="modal-meta">
+        <div><span>BEST FOR</span><strong id="modalBestFor"></strong></div>
+        <div><span>TRY IT</span><strong id="modalTry"></strong></div>
+      </div>
+      <div class="modal-tags" id="modalTags"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast">Component selected — let's build.</div>
+  <script src="script.js"></script>
+</body>
+</html>
